@@ -123,7 +123,7 @@ gcloud compute instances list \
 
 **Expected result:** `PERMISSION_DENIED`
 
-![Step 1.3 — Permission denied on compute instances](images/acxt-screenshots/image1.png)
+![Step 1.3 — Permission denied on compute instances](images/image1.png)
 
 ---
 
